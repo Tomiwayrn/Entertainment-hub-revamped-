@@ -148,7 +148,7 @@ The palette pairs **Midnight Charcoal + Spotlight Amber**: deep neutral surfaces
 
 ## Layout
 
-The home surface uses a full-width hero above vertically stacked horizontal rails. Each rail scrolls sideways through uniform 2:3 posters and ends with a “See all” route; category and search results use a responsive poster grid instead. The category filter rail hides its scrollbar while retaining horizontal scrolling. Do not turn the home page into the catalog grid.
+The home surface uses a full-width hero above vertically stacked horizontal rails. Each rail scrolls sideways through uniform 2:3 posters and ends with a “See all” route; category and search results use a responsive poster grid instead. The category filter rail hides its scrollbar while retaining horizontal scrolling, with a compact scrubber that stays synchronized and supports track click/drag, arrow, and keyboard navigation. Do not turn the home page into the catalog grid.
 
 The desktop shell is capped at 1680px, with page gutters of `clamp(20px, 5vw, 76px)`. Poster rails use columns from `clamp(132px, 13.2vw, 190px)` on wide screens and `clamp(124px, 31vw, 160px)` on mobile. At 760px and below, navigation wraps, rail arrows give way to touch scrolling, and catalog grids reduce to three columns; at 390px and below they reduce to two.
 
