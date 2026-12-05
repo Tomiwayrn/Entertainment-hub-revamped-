@@ -1,0 +1,217 @@
+{
+  "title": "Choose the visual world",
+  "question": "The direction roll assigned The Projectionist's Cue Sheet. Keep it, choose a competing direction, or reroll.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "The Projectionist's Cue Sheet",
+      "kicker": "THE ROLL",
+      "lineage": "cinema projectionist's cue sheets and countdown leaders",
+      "thesis": "A precise cue sequence turns a huge film catalog into the next title worth pulling forward.",
+      "palette": ["#111815", "#e7e1d1", "#e3b24d", "#d6533d"],
+      "materials": ["matte cue stock", "film-leader marks", "projector-light stills"],
+      "viewport": "A compact numbered cue rail anchors a wide, image-led current selection; title, release facts, and trailer/detail/save controls align on a shared grid below it.",
+      "risk": "The projection-room reference can feel technical unless film art stays dominant and the cue numbers stay secondary.",
+      "raised": [
+        {
+          "from": "challenger-manual-acetate-tab-board",
+          "raise": "The cue surface owns its full viewport as one continuous instrument, not a stack of isolated cards."
+        },
+        {
+          "from": "challenger-boarding-pass-gate-board",
+          "raise": "When filters or pages change, keep the current title context anchored so the catalog never feels to reset."
+        }
+      ],
+      "wireframe": {
+        "cols": 12,
+        "rows": 10,
+        "regions": [
+          {"label": "masthead and search", "x": 0, "y": 0, "w": 12, "h": 1},
+          {"label": "numbered cue index", "x": 0, "y": 1, "w": 2, "h": 8, "accent": true},
+          {"label": "selected title still and details", "x": 2, "y": 1, "w": 10, "h": 5},
+          {"label": "next titles in cue sequence", "x": 2, "y": 6, "w": 10, "h": 3},
+          {"label": "utility footer", "x": 0, "y": 9, "w": 12, "h": 1}
+        ]
+      }
+    },
+    {
+      "id": "model-pick",
+      "label": "The Listening Crate",
+      "kicker": "IMPECCABLE'S PICK",
+      "lineage": "independent record-shop listening tables and sleeve dividers",
+      "thesis": "Treat every poster like a sleeve worth pulling from the crate.",
+      "palette": ["#17251e", "#d7f0bc", "#ef6d4d", "#f0e9d8"],
+      "materials": ["printed sleeves", "fluorescent divider tabs", "screen-printed type"],
+      "viewport": "A broad featured sleeve sits beside a tactile, browsable crate; stacked dividers open Trending, Movies, Series, Search, and Watchlist as distinct shelves.",
+      "risk": "The record-store metaphor can read retro unless the shelf behavior and typography are decisively contemporary.",
+      "wireframe": {
+        "cols": 12,
+        "rows": 10,
+        "regions": [
+          {"label": "brand and slim global actions", "x": 0, "y": 0, "w": 12, "h": 1},
+          {"label": "shelf dividers", "x": 0, "y": 1, "w": 2, "h": 9, "accent": true},
+          {"label": "oversized featured sleeve", "x": 2, "y": 1, "w": 5, "h": 7},
+          {"label": "release metadata and save action", "x": 7, "y": 1, "w": 5, "h": 4},
+          {"label": "next sleeves in the crate", "x": 7, "y": 5, "w": 5, "h": 3},
+          {"label": "category crates", "x": 2, "y": 8, "w": 10, "h": 2}
+        ]
+      }
+    },
+    {
+      "id": "challenger-teletext",
+      "label": "Teletext Service",
+      "verdict": "competitive",
+      "lineage": "broadcast teletext magazines",
+      "thesis": "A numbered broadcast index makes a sprawling catalog feel immediate.",
+      "palette": ["#0000c0", "#ffff00", "#00c000", "#ffffff"],
+      "materials": ["block mosaic", "phosphor color fields", "page-number navigation"],
+      "viewport": "A P100 index opens into numbered movie and series pages; release artwork and metadata occupy a disciplined modular grid.",
+      "case": "The page-number hierarchy is easy to understand, but its legacy screen language may feel novelty-first.",
+      "risk": "Retrofuturism overwhelms legibility when page colors and pixel treatments are not strictly controlled.",
+      "wireframe": {
+        "cols": 12,
+        "rows": 10,
+        "regions": [
+          {"label": "P100 brand and search row", "x": 0, "y": 0, "w": 12, "h": 1},
+          {"label": "numbered channel index", "x": 0, "y": 1, "w": 3, "h": 9, "accent": true},
+          {"label": "featured program tile", "x": 3, "y": 1, "w": 6, "h": 5},
+          {"label": "page facts and actions", "x": 9, "y": 1, "w": 3, "h": 5},
+          {"label": "numbered program results", "x": 3, "y": 6, "w": 9, "h": 4}
+        ]
+      }
+    },
+    {
+      "id": "challenger-doujin-catalog",
+      "label": "Convention Circle Catalog",
+      "verdict": "competitive",
+      "lineage": "fan-convention catalogues and hall maps",
+      "thesis": "A packed, illustrated index rewards fast scanning and personal collecting.",
+      "palette": ["#f1e7d4", "#262420", "#d64f3d", "#73855a"],
+      "materials": ["newsprint", "inked thumbnail grid", "hand-marked index"],
+      "viewport": "An editorially dense field of cover art shares one coordinate system with genre tabs and saved-title marks.",
+      "case": "The dense visual index makes exploration vivid, but convention table codes and maps do not exist in this catalog.",
+      "risk": "Too many tiny cells can bury titles, ratings, and comfortable touch targets.",
+      "wireframe": {
+        "cols": 12,
+        "rows": 10,
+        "regions": [
+          {"label": "masthead and search", "x": 0, "y": 0, "w": 12, "h": 1},
+          {"label": "genre and format dividers", "x": 0, "y": 1, "w": 2, "h": 9, "accent": true},
+          {"label": "current feature among the index cells", "x": 2, "y": 1, "w": 5, "h": 4},
+          {"label": "quick title details and actions", "x": 7, "y": 1, "w": 5, "h": 4},
+          {"label": "whole-cell poster index", "x": 2, "y": 5, "w": 10, "h": 5}
+        ]
+      }
+    },
+    {
+      "id": "challenger-manual-acetate-tab-board",
+      "label": "Acetate Reference Manual",
+      "verdict": "declined",
+      "lineage": "technical reference manuals with transparent overlays",
+      "thesis": "Separate a solid section board from translucent, precisely aligned content leaves.",
+      "palette": ["#e6c63c", "#e9e3d6", "#323b45"],
+      "materials": ["clear acetate", "punched leaves", "colored divider board"],
+      "case": "Clear layered composition, but reference manuals do not match how people browse popular entertainment.",
+      "kept": "Make the entire browsing viewport feel like one committed environment.",
+      "risk": "Translucent layers can reduce contrast over poster artwork.",
+      "wireframe": {
+        "cols": 12,
+        "rows": 10,
+        "regions": [
+          {"label": "stepped section tab rail", "x": 0, "y": 0, "w": 2, "h": 10, "accent": true},
+          {"label": "single illustrated content leaf", "x": 2, "y": 0, "w": 10, "h": 8},
+          {"label": "register and page controls", "x": 2, "y": 8, "w": 10, "h": 2}
+        ]
+      }
+    },
+    {
+      "id": "challenger-boarding-pass-gate-board",
+      "label": "Boarding Pass and Gate Board",
+      "verdict": "declined",
+      "lineage": "airport departure boards and segmented travel passes",
+      "thesis": "A ranked live board keeps changed rows visible as they move.",
+      "palette": ["#101820", "#f3f0e6", "#eaaa35", "#cd4835"],
+      "materials": ["segmented ticket stock", "tabular figures", "persistent alert marker"],
+      "case": "Row identity is clear, but actual flight times, gates, and live changes have no product data.",
+      "kept": "Keep title context visible while a filter or page change settles.",
+      "risk": "Travel-board language implies live scheduling and availability the catalog cannot confirm.",
+      "wireframe": {
+        "cols": 12,
+        "rows": 10,
+        "regions": [
+          {"label": "compact trip-style masthead", "x": 0, "y": 0, "w": 12, "h": 1},
+          {"label": "ranked title rows", "x": 0, "y": 1, "w": 8, "h": 8},
+          {"label": "selected title pass", "x": 8, "y": 1, "w": 4, "h": 8, "accent": true},
+          {"label": "pagination", "x": 0, "y": 9, "w": 12, "h": 1}
+        ]
+      }
+    },
+    {
+      "id": "challenger-saville-coded-sleeve",
+      "label": "Coded Catalogue Sleeve",
+      "verdict": "declined",
+      "lineage": "Peter Saville's Factory Records visual catalogue system",
+      "thesis": "Color blocks and pulse-line marks identify titles before they are decoded.",
+      "palette": ["#090a0d", "#f1f0ea", "#879aa4"],
+      "materials": ["matte black stock", "hairline plots", "coded color strips"],
+      "case": "The coded-only identity conceals titles and weakens basic search and browsing clarity.",
+      "kept": "Give the active title one clear state that can be spotted without reading every card.",
+      "risk": "A cryptic code system becomes a barrier instead of a discovery aid.",
+      "wireframe": {
+        "cols": 12,
+        "rows": 10,
+        "regions": [
+          {"label": "minimal fac index and search", "x": 0, "y": 0, "w": 12, "h": 1},
+          {"label": "sequence index", "x": 0, "y": 1, "w": 2, "h": 9, "accent": true},
+          {"label": "coded selected title plot", "x": 2, "y": 1, "w": 7, "h": 7},
+          {"label": "title decode and details", "x": 9, "y": 1, "w": 3, "h": 7},
+          {"label": "related title pulse strip", "x": 2, "y": 8, "w": 10, "h": 2}
+        ]
+      }
+    },
+    {
+      "id": "challenger-emission-line-rail",
+      "label": "Emission-Line Rail",
+      "verdict": "declined",
+      "lineage": "laboratory spectrograms and calibrated instrument rails",
+      "thesis": "One calibrated rail maps every result and every state to a precise position.",
+      "palette": ["#1b2024", "#dedbd1", "#f1ca62", "#7bb5c3"],
+      "materials": ["charcoal continuum", "calibrated line marks", "bone legends"],
+      "case": "Its precision is strong, but a spectrum's states and wavelengths are not a useful movie taxonomy.",
+      "kept": "Use clear text and shape as well as color to distinguish selected and saved states.",
+      "risk": "A rail-only layout hides cover art and makes unrelated titles look like data points.",
+      "wireframe": {
+        "cols": 12,
+        "rows": 10,
+        "regions": [
+          {"label": "single calibrated navigation rail", "x": 0, "y": 0, "w": 1, "h": 10, "accent": true},
+          {"label": "selected full artwork plate", "x": 2, "y": 1, "w": 6, "h": 7},
+          {"label": "title text and actions", "x": 8, "y": 1, "w": 4, "h": 7},
+          {"label": "neighboring title marks", "x": 2, "y": 8, "w": 10, "h": 2}
+        ]
+      }
+    }
+  ],
+  "reroll": {"registers": ["safer", "bolder"]},
+  "buildPath": {"value": "code", "toggle": false},
+  "canon": true,
+  "canonCard": {
+    "label": "The category standard",
+    "thesis": "A contemporary streaming homepage with a featured title and familiar browsing shelves.",
+    "palette": ["#101114", "#f4f3f0", "#e9ab4e"],
+    "materials": ["full-bleed title artwork", "horizontal poster rails", "compact discovery controls"],
+    "viewport": "A hero-led homepage followed by recognizable Trending, Movies, Series, and Top Rated shelves.",
+    "risk": "It will feel familiar and immediately usable, but will not distinguish this catalog from streaming-service competitors.",
+    "wireframe": {
+      "cols": 12,
+      "rows": 10,
+      "regions": [
+        {"label": "sticky navigation", "x": 0, "y": 0, "w": 12, "h": 1},
+        {"label": "featured title and actions", "x": 0, "y": 1, "w": 12, "h": 6, "accent": true},
+        {"label": "trending posters", "x": 0, "y": 7, "w": 12, "h": 2},
+        {"label": "next category heading", "x": 0, "y": 9, "w": 12, "h": 1}
+      ]
+    }
+  },
+  "steer": true
+}

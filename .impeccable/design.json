@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T22:37:49.940Z",
+  "title": "Design System: Entertainment Hub",
+  "extensions": {
+    "colorMeta": {
+      "midnight-charcoal": {
+        "role": "neutral",
+        "displayName": "Midnight Charcoal",
+        "canonical": "#101114",
+        "tonalRamp": ["#0a0b0e", "#202125", "#393a3e", "#545559", "#707175", "#8e8f93", "#acaeb2", "#dcdee2"]
+      },
+      "raised-graphite": {
+        "role": "neutral",
+        "displayName": "Raised Graphite",
+        "canonical": "#191a1f",
+        "tonalRamp": ["#0a0b0f", "#202126", "#393a40", "#54555b", "#707177", "#8d8f95", "#acadb4", "#dcdee5"]
+      },
+      "soft-graphite": {
+        "role": "neutral",
+        "displayName": "Soft Graphite",
+        "canonical": "#202127",
+        "tonalRamp": ["#0a0b10", "#202127", "#393a41", "#54555c", "#707178", "#8d8f96", "#acadb5", "#dcdde6"]
+      },
+      "porcelain-ink": {
+        "role": "neutral",
+        "displayName": "Porcelain Ink",
+        "canonical": "#f4f3f0",
+        "tonalRamp": ["#0c0b09", "#22221f", "#3b3a38", "#565553", "#72716f", "#908f8c", "#afaeab", "#dfdedb"]
+      },
+      "muted-silver": {
+        "role": "neutral",
+        "displayName": "Muted Silver",
+        "canonical": "#a8a9ae",
+        "tonalRamp": ["#0a0b0e", "#212125", "#393a3e", "#545559", "#707176", "#8e8f94", "#adaeb3", "#dddee3"]
+      },
+      "spotlight-amber": {
+        "role": "primary",
+        "displayName": "Spotlight Amber",
+        "canonical": "#e9ab4e",
+        "tonalRamp": ["#130900", "#301d01", "#503405", "#724d0b", "#986603", "#bd8219", "#dea143", "#fed7a3"]
+      },
+      "amber-highlight": {
+        "role": "primary",
+        "displayName": "Amber Highlight",
+        "canonical": "#f2bf70",
+        "tonalRamp": ["#120900", "#2f1e01", "#4e3506", "#704e0d", "#966706", "#b68534", "#d6a455", "#fdd8a0"]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "rgba(255, 255, 255, 0.1)",
+        "tonalRamp": ["rgba(255, 255, 255, 0.025)", "rgba(255, 255, 255, 0.050)", "rgba(255, 255, 255, 0.075)", "rgba(255, 255, 255, 0.100)", "rgba(255, 255, 255, 0.125)", "rgba(255, 255, 255, 0.150)", "rgba(255, 255, 255, 0.175)", "rgba(255, 255, 255, 0.200)"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Featured release headlines over artwork."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Collection and detail page headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Rail headings and prominent card titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptions and explanatory copy."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, metadata, and compact control text."
+      }
+    },
+    "shadows": [
+      {
+        "name": "poster-rest",
+        "value": "0 8px 18px rgba(0, 0, 0, 0.22)",
+        "purpose": "Soft separation for poster artwork."
+      },
+      {
+        "name": "poster-focus",
+        "value": "0 18px 34px rgba(0, 0, 0, 0.58), 0 0 25px rgba(233, 171, 78, 0.16)",
+        "purpose": "Interactive lift and restrained amber emphasis."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-focus",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Poster, rail, and hero entrance movement."
+      },
+      {
+        "name": "ease-state",
+        "value": "160ms ease",
+        "purpose": "Button, navigation, and filter state changes."
+      }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "1050px" },
+      { "name": "mobile", "value": "760px" },
+      { "name": "compact", "value": "390px" },
+      { "name": "narrow", "value": "360px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Warm, direct action for the featured title and primary recovery actions.",
+      "html": "<button class=\"ds-button-primary\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5v14l11-7z\"/></svg>Play trailer</button>",
+      "css": ".ds-button-primary { display: inline-flex; min-height: 43px; align-items: center; justify-content: center; gap: 9px; padding: 0 17px; border: 0; border-radius: 7px; background: #e9ab4e; color: #171512; font: 700 13px 'DM Sans', sans-serif; cursor: pointer; transition: background 160ms ease, transform 160ms ease; } .ds-button-primary svg { width: 18px; height: 18px; fill: currentColor; } .ds-button-primary:hover { background: #f2bf70; transform: translateY(-1px); } .ds-button-primary:focus-visible { outline: 2px solid #f2bf70; outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Quiet secondary action against the dark hero and catalog surfaces.",
+      "html": "<button class=\"ds-button-secondary\">More info</button>",
+      "css": ".ds-button-secondary { min-height: 43px; padding: 0 17px; border: 1px solid rgba(255,255,255,.2); border-radius: 7px; background: rgba(22,23,27,.72); color: #f4f3f0; font: 700 13px 'DM Sans', sans-serif; cursor: pointer; transition: background 160ms ease, border-color 160ms ease, transform 160ms ease; } .ds-button-secondary:hover { border-color: rgba(255,255,255,.38); background: rgba(40,41,46,.9); transform: translateY(-1px); } .ds-button-secondary:focus-visible { outline: 2px solid #e9ab4e; outline-offset: 3px; }"
+    },
+    {
+      "name": "Search Input",
+      "kind": "input",
+      "refersTo": "search-input",
+      "description": "Compact global search field in the sticky navigation.",
+      "html": "<label class=\"ds-search\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"6.5\"/><path d=\"m16 16 4 4\"/></svg><input aria-label=\"Search movies and series\" placeholder=\"Search movies & series\" /></label>",
+      "css": ".ds-search { display: flex; width: 300px; height: 42px; align-items: center; gap: 10px; padding: 0 14px; border: 1px solid rgba(255,255,255,.1); border-radius: 8px; background: rgba(255,255,255,.045); color: #a8a9ae; transition: border-color 160ms ease, background 160ms ease; } .ds-search svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; } .ds-search input { width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: #f4f3f0; font: 400 13px 'DM Sans', sans-serif; } .ds-search:focus-within { border-color: rgba(233,171,78,.55); background: rgba(255,255,255,.075); } .ds-search:focus-within input:focus-visible { outline: 0; }"
+    },
+    {
+      "name": "Selected Genre Chip",
+      "kind": "chip",
+      "refersTo": "genre-chip-selected",
+      "description": "Filter state for the movie and series catalog.",
+      "html": "<button class=\"ds-chip\" aria-pressed=\"true\">Science Fiction</button>",
+      "css": ".ds-chip { min-height: 35px; padding: 0 13px; border: 1px solid #e9ab4e; border-radius: 999px; background: rgba(233,171,78,.13); color: #f1c782; font: 600 12px 'DM Sans', sans-serif; cursor: pointer; transition: background 160ms ease, color 160ms ease; } .ds-chip:hover { background: rgba(233,171,78,.2); color: #f4f3f0; } .ds-chip:focus-visible { outline: 2px solid #e9ab4e; outline-offset: 3px; }"
+    },
+    {
+      "name": "Poster Card",
+      "kind": "card",
+      "refersTo": "poster-card",
+      "description": "2:3 cover with title metadata and a restrained focus lift.",
+      "html": "<article class=\"ds-poster\"><div class=\"ds-poster__art\" role=\"img\" aria-label=\"Featured movie poster\"></div><h3>Dune</h3><span>2021 · ★ 7.8</span></article>",
+      "css": ".ds-poster { width: 150px; color: #f4f3f0; font-family: 'DM Sans', sans-serif; } .ds-poster__art { aspect-ratio: 2 / 3; overflow: hidden; border-radius: 8px; background: radial-gradient(ellipse at 70% 22%, rgba(233,171,78,.35), transparent 34%), linear-gradient(145deg, #393a41, #101114 72%); box-shadow: 0 8px 18px rgba(0,0,0,.22); transition: transform 250ms cubic-bezier(.16,1,.3,1), box-shadow 250ms ease; } .ds-poster:hover .ds-poster__art { transform: translateY(-3px) scale(1.05); box-shadow: 0 18px 34px rgba(0,0,0,.58), 0 0 25px rgba(233,171,78,.16); } .ds-poster h3 { margin: 9px 0 3px; overflow: hidden; font-size: 13px; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; } .ds-poster span { color: #a8a9ae; font-size: 11px; }"
+    },
+    {
+      "name": "Featured Hero",
+      "kind": "custom",
+      "description": "Full-width artwork stage with readable title and direct actions.",
+      "html": "<section class=\"ds-hero\"><div class=\"ds-hero__copy\"><h2>Featured release</h2><p>2026 · ★ 8.2 · Movie</p><button>Play trailer</button></div></section>",
+      "css": ".ds-hero { display: flex; min-height: 260px; align-items: flex-end; padding: 28px; border-radius: 8px; background: linear-gradient(90deg, rgba(13,14,17,.94), rgba(13,14,17,.1)), linear-gradient(135deg, #393a41, #101114); color: #f4f3f0; font-family: 'DM Sans', sans-serif; } .ds-hero__copy h2 { margin: 0 0 8px; font-size: clamp(32px, 5vw, 48px); line-height: 1.02; letter-spacing: -.045em; } .ds-hero__copy p { color: #d3d2d3; font-size: 13px; } .ds-hero__copy button { min-height: 40px; padding: 0 16px; border: 0; border-radius: 7px; background: #e9ab4e; color: #171512; font: 700 13px 'DM Sans', sans-serif; cursor: pointer; } .ds-hero__copy button:hover { background: #f2bf70; } .ds-hero__copy button:focus-visible { outline: 2px solid #f2bf70; outline-offset: 3px; }"
+    },
+    {
+      "name": "Primary Navigation",
+      "kind": "nav",
+      "description": "Sticky navigation with a precise amber active indicator.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav__brand\" href=\"#\">ENTERTAINMENT HUB</a><a class=\"ds-nav__active\" href=\"#\">Discover</a><a href=\"#\">Movies</a><a href=\"#\">Series</a></nav>",
+      "css": ".ds-nav { display: flex; min-height: 60px; align-items: center; gap: 24px; padding: 0 20px; border-bottom: 1px solid rgba(255,255,255,.1); background: rgba(16,17,20,.86); color: #a8a9ae; font: 600 13px 'DM Sans', sans-serif; } .ds-nav a { position: relative; color: inherit; text-decoration: none; transition: color 160ms ease; } .ds-nav a:hover, .ds-nav a:focus-visible { color: #f4f3f0; } .ds-nav a:focus-visible { outline: 2px solid #e9ab4e; outline-offset: 4px; } .ds-nav .ds-nav__brand { margin-right: auto; color: #f4f3f0; font-weight: 700; letter-spacing: .045em; } .ds-nav .ds-nav__active { color: #f4f3f0; } .ds-nav .ds-nav__active::after { position: absolute; right: 0; bottom: -22px; left: 0; height: 2px; border-radius: 3px; background: #e9ab4e; content: ''; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Streaming Catalog Wall",
+    "overview": "Entertainment Hub is a focused, cinematic catalog surface: one featured release establishes the moment, then poster-led rails make the depth of the catalog immediately scannable. Keep the artwork in front and the interface quiet, using charcoal layers and compact, legible metadata rather than surrounding posters with heavy containers.\n\nDM Sans gives navigation, titles, and controls one consistent voice. Spotlight amber is reserved for actions and active states, while hover and focus bring a title forward without making the rest of the catalog disappear.",
+    "keyCharacteristics": [
+      "Full-bleed featured artwork followed by horizontal 2:3 poster rails.",
+      "Quiet charcoal layers with a restrained amber action color.",
+      "Focused controls and quick title details revealed in context."
+    ],
+    "rules": [
+      {
+        "name": "The Spotlight Rule",
+        "body": "Amber identifies an action, selected state, or rating; let the title artwork supply the rest of the screen's color.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Voice Rule",
+        "body": "Use DM Sans throughout the interface; do not introduce a second display face for headings or controls.",
+        "section": "typography"
+      },
+      {
+        "name": "The Resting Surface Rule",
+        "body": "Keep surfaces quiet at rest; use stronger depth only to clarify focus and interaction.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the 2:3 poster ratio consistent across rails and grids.",
+      "Do reserve amber for actions, selection, and meaningful emphasis.",
+      "Do keep category grids on dedicated “See all” pages, not as the home-page default.",
+      "Do preserve clear keyboard focus and the reduced-motion preference."
+    ],
+    "donts": [
+      "Don't surround the home rails with heavy boxed panels or individual scrollbars.",
+      "Don't place a kicker or eyebrow above a heading; let the title carry its own hierarchy.",
+      "Don't use a second typeface or let long plot copy occupy the poster-card surface."
+    ]
+  }
+}
